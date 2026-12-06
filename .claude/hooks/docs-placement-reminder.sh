@@ -6,6 +6,7 @@ path=$(printf '%s' "$input" | sed -n 's/.*"file_path"[[:space:]]*:[[:space:]]*"\
 [ -z "$path" ] && exit 0
 rel=${path#"${CLAUDE_PROJECT_DIR:-$PWD}/"}
 case "$rel" in
+  /*) exit 0 ;;  # outside the project: not ours to place
   *.md) ;;
   *) exit 0 ;;
 esac
