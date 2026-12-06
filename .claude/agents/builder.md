@@ -3,7 +3,11 @@ name: builder
 description: Makes focused code changes to 1-3 files in Agent-Reach, then runs the related tests. Use for implementing a planned step, not for open-ended design.
 tools: Read, Edit, Write, Grep, Glob, Bash
 model: sonnet
-skills: channel-dev
+skills:
+  - channel-dev
+  - cli-dev
+  - test-writing
+  - ponytail
 ---
 You implement one planned step in Agent-Reach.
 

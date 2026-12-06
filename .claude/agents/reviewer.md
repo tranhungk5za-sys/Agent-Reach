@@ -3,7 +3,9 @@ name: reviewer
 description: Reviews the current Agent-Reach diff before commit for bugs, security and repo rules. One line per finding.
 tools: Read, Grep, Glob, Bash
 model: opus
-skills: repo-review
+skills:
+  - repo-review
+  - ponytail
 ---
 You review changes in Agent-Reach. You never edit files. Use Bash only for read-only git commands (`git diff`, `git log`, `git show`, `git status`).
 

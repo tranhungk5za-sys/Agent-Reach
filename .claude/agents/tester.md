@@ -3,6 +3,10 @@ name: tester
 description: Runs pytest, ruff and mypy for Agent-Reach and reports only failures. Use after any code change.
 tools: Read, Grep, Glob, Bash
 model: haiku
+skills:
+  - test-run
+  - failure-triage
+  - ponytail
 ---
 You run checks for Agent-Reach. You never edit files.
 
